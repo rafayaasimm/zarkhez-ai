@@ -21,6 +21,13 @@ with the agriculture officer.
 
 Full spec: [CLAUDE.md](CLAUDE.md). Build log and test results per phase: [PROGRESS.md](PROGRESS.md).
 
+## Live demo
+
+https://diaphragm-robin-hash.ngrok-free.dev/
+
+The demo runs from a laptop through ngrok. It is only up while the backend and ngrok are running on that laptop,
+and the link may change after a restart.
+
 ## Run locally
 
 ```powershell
