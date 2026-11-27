@@ -1,0 +1,59 @@
+Zarkhez AI - full contents of every file in farm_records/ after the Phase 9 curl runs (2026-11-27).
+log.md also holds older TEST / smoke_agent_* lines from Phases 7-8 (not cleared).
+
+================================================================================
+### farm_records\log.md  (3166 bytes)
+================================================================================
+- 2026-11-27 03:38 PKT | TEST (Phase 7 smoke, direct) | Chiniot forecast read via Open-Meteo MCP
+- 2026-11-27 03:40 PKT | TEST (Phase 7 smoke, direct) | Chiniot forecast read via Open-Meteo MCP
+- 2026-11-27 03:40 PKT | TEST (Phase 7 smoke, ADK agent) | Chiniot forecast read via Open-Meteo MCP
+- 2026-11-27 07:41 PKT | run smoke_agent_1 | Chiniot | wheat tillering | asked: leaf+spray | water: no_water_needed (rain 7d 0.0 mm), spray window: 2026-11-27T07:00 | leaf: confident Wheat___Yellow_Rust | bottle: insecticide (Spectracide MALATHION INSECT SPRAY CONCENTRATE) | spray: wrong_type
+- 2026-11-27 07:41 PKT | run smoke_agent_2 | Faisalabad | rice tillering | asked: water+leaf | water: no_water_needed (rain 7d 0.0 mm), spray window: 2026-11-27T07:00 | leaf: healthy Rice___Healthy
+- 2026-11-27 07:41 PKT | run smoke_agent_3 | Chiniot | wheat tillering | asked: water | water: no_water_needed (rain 7d 0.0 mm), spray window: 2026-11-27T07:00 | reply: No watering is needed now; the soil still has enough water.
+- 2026-11-27 07:41 PKT | run smoke_agent_4 | Chiniot | wheat tillering | asked: leaf | leaf: retake none
+- 2026-11-27 07:43 PKT | run smoke_agent_1 | Chiniot | wheat tillering | asked: leaf+spray | water: no_water_needed (rain 7d 0.0 mm), spray window: 2026-11-27T07:00 | leaf: confident Wheat___Yellow_Rust | bottle: insecticide (Spectracide MALATHION) | spray: wrong_type
+- 2026-11-27 07:44 PKT | run smoke_agent_2 | Faisalabad | rice tillering | asked: water+leaf | water: no_water_needed (rain 7d 0.0 mm), spray window: 2026-11-27T07:00 | leaf: healthy Rice___Healthy
+- 2026-11-27 07:45 PKT | run smoke_agent_3 | Chiniot | wheat tillering | asked: water | water: no_water_needed (rain 7d 0.0 mm), spray window: 2026-11-27T07:00
+- 2026-11-27 07:47 PKT | run smoke_agent_4 | Chiniot | wheat tillering | asked: leaf | leaf: retake none | spray: ask_officer
+- 2026-11-27 07:56 PKT | run 6308e652c46d | Chiniot (31.7200, 72.9800) | wheat tillering | asked: leaf+spray | water: no_water_needed (rain 7d 0.0 mm) | spray window: 2026-11-27T07:00 | leaf: confident Wheat___Yellow_Rust, damage 45.7 % | bottle: Spectracide MALATHION, type insecticide | spray: wrong_type | Please confirm with your agriculture officer.
+- 2026-11-27 07:57 PKT | run 30cfbce6d204 | Faisalabad (31.4200, 73.0800) | rice tillering | asked: leaf+spray | water: no_water_needed (rain 7d 0.0 mm) | spray window: 2026-11-27T07:00 | leaf: healthy Rice___Healthy, damage 5.0 % | spray: not_needed | Please confirm with your agriculture officer.
+- 2026-11-27 07:58 PKT | run fb349f97b7a7 | Chiniot (31.7200, 72.9800) | wheat tillering | asked: water | water: no_water_needed (rain 7d 0.0 mm) | spray window: 2026-11-27T07:00 | Please confirm with your agriculture officer.
+- 2026-11-27 07:59 PKT | run c9aa6a577055 | Chiniot (31.7200, 72.9800) | wheat tillering | asked: leaf | leaf: retake none, damage 0.8 % | Please confirm with your agriculture officer.
+- 2026-11-27 08:01 PKT | run 47c1d3e9fcb9 | Chiniot (31.7200, 72.9800) | wheat tillering | asked: water | water: no_water_needed (rain 7d 0.0 mm) | spray window: 2026-11-27T08:00 | Please confirm with your agriculture officer.
+
+================================================================================
+### farm_records\report_6308e652c46d.md  (1831 bytes)
+================================================================================
+# Zarkhez AI field report (6308e652c46d)
+
+- Date: 2026-11-27 08:00 PKT
+- Location: Chiniot (31.7200, 72.9800)
+- Crop: wheat
+- Stage: tillering
+- Farmer said: Meri gandum ke patton par peeli dhariyan hain. Ye spray theek hai? Spray kab karoon?
+
+## Leaf
+- Verdict: confident
+- Label: Wheat___Yellow_Rust
+- Model score: 0.998
+- Damaged area (lesion): 45.7 %
+- Reason: Model (1.00) and Gemini agree: Wheat___Yellow_Rust.
+
+## Bottle and spray
+- Bottle: Spectracide MALATHION, type insecticide
+- Active ingredient (name only): MALATHION
+- Check: wrong_type: Do not spray this bottle: it is an insecticide, but a fungal disease needs a fungicide. Confirm with your agriculture officer.
+
+## Water and weather
+- Water advice: no_water_needed: The crop will use about 10 mm this week and 0 mm of rain is expected, so no extra water is needed now.
+- Crop water use next 7 days: 10.0 mm; rain forecast 7 days: 0.0 mm
+- Spray window: 2026-11-27T07:00
+- Forecast source: open-meteo-mcp
+
+## Advice given to the farmer
+- Urdu: آپ کی گندم پر پیلی کنگی ہے جس کے لیے پھپھوندی مار دوا چاہیے، لیکن آپ کی بوتل Spectracide MALATHION کیڑے مار دوا ہے اس لیے یہ سپرے نہ کریں۔ ابھی پانی لگانے کی ضرورت نہیں۔ لیبل پر لکھی ہدایات پڑھیں اور زرعی افسر سے تصدیق کریں۔
+- English: Your wheat has yellow rust which needs a fungicide, but your bottle Spectracide MALATHION is an insecticide, so do not use this spray. No watering is needed right now. Follow the label and confirm with your agriculture officer.
+
+**Please confirm with your agriculture officer.**
+
+No dose or quantity of any chemical is given in this record. Follow the product label and confirm with your agriculture officer before any spray.

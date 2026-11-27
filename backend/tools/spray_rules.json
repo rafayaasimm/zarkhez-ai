@@ -1,0 +1,12 @@
+{
+  "_comment": "CLAUDE.md section 6. Problem category -> the product TYPE it needs. 'none' = no spray needed. Categories not listed here (unknown, not_a_leaf, other_crop) -> ask_officer. Never put a dose or quantity in this file.",
+  "needs": {
+    "fungal_disease": "fungicide",
+    "insect_pest": "insecticide",
+    "weed": "herbicide",
+    "nutrient_deficiency": "fertilizer",
+    "healthy": "none"
+  },
+  "product_types": ["fungicide", "insecticide", "herbicide", "fertilizer"],
+  "officer_line_en": "Follow the label and confirm with your agriculture officer."
+}

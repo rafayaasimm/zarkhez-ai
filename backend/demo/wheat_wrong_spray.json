@@ -1,0 +1,273 @@
+{
+  "run_id": "6308e652c46d",
+  "request": {
+    "transcript": "Meri gandum ke patton par peeli dhariyan hain. Ye spray theek hai? Spray kab karoon?",
+    "language": "roman_urdu",
+    "wants_water": false,
+    "wants_leaf": true,
+    "wants_spray": true,
+    "crop": "wheat",
+    "summary_en": "The farmer asks about yellow stripes on wheat leaves, whether a specific spray is correct, and when to apply it.",
+    "days_since_water": null,
+    "source": "gemini_text",
+    "warnings": [],
+    "error": null
+  },
+  "water": {
+    "decision": "no_water_needed",
+    "reason_en": "The crop will use about 10 mm this week and 0 mm of rain is expected, so no extra water is needed now.",
+    "crop": "wheat",
+    "stage": "tillering",
+    "kc": 0.75,
+    "crop_use_7d_mm": 10.0,
+    "rain_3d_mm": 0.0,
+    "rain_7d_mm": 0.0,
+    "net_mm": 10.0,
+    "first_rain_day": null,
+    "days_since_water": null,
+    "soil_used_mm": null,
+    "days": [
+      {
+        "date": "2026-11-27",
+        "rain_mm": 0.0,
+        "rain_prob": 0.0,
+        "et0_mm": 2.12,
+        "kc": 0.75,
+        "crop_use_mm": 1.59,
+        "wind_max_kmh": 7.2,
+        "tmax_c": 23.6
+      },
+      {
+        "date": "2026-11-28",
+        "rain_mm": 0.0,
+        "rain_prob": 0.0,
+        "et0_mm": 2.02,
+        "kc": 0.75,
+        "crop_use_mm": 1.52,
+        "wind_max_kmh": 5.4,
+        "tmax_c": 23.8
+      },
+      {
+        "date": "2026-11-29",
+        "rain_mm": 0.0,
+        "rain_prob": 0.0,
+        "et0_mm": 2.04,
+        "kc": 0.75,
+        "crop_use_mm": 1.53,
+        "wind_max_kmh": 5.6,
+        "tmax_c": 23.7
+      },
+      {
+        "date": "2026-11-30",
+        "rain_mm": 0.0,
+        "rain_prob": 0.0,
+        "et0_mm": 2.0,
+        "kc": 0.75,
+        "crop_use_mm": 1.5,
+        "wind_max_kmh": 5.7,
+        "tmax_c": 23.5
+      },
+      {
+        "date": "2026-12-01",
+        "rain_mm": 0.0,
+        "rain_prob": 0.0,
+        "et0_mm": 1.94,
+        "kc": 0.75,
+        "crop_use_mm": 1.46,
+        "wind_max_kmh": 7.1,
+        "tmax_c": 23.2
+      },
+      {
+        "date": "2026-12-02",
+        "rain_mm": 0.0,
+        "rain_prob": 0.0,
+        "et0_mm": 1.93,
+        "kc": 0.75,
+        "crop_use_mm": 1.45,
+        "wind_max_kmh": 7.2,
+        "tmax_c": 23.0
+      },
+      {
+        "date": "2026-12-03",
+        "rain_mm": 0.0,
+        "rain_prob": 0.0,
+        "et0_mm": 1.28,
+        "kc": 0.75,
+        "crop_use_mm": 0.96,
+        "wind_max_kmh": 4.2,
+        "tmax_c": 21.2
+      }
+    ],
+    "spray_window": {
+      "start": "2026-11-27T07:00",
+      "ok": true,
+      "reason_en": "Fri 27 Nov 07:00 is the first calm, dry start: wind under 15 km/h and no rain for 7 hours."
+    },
+    "source": "open-meteo-mcp",
+    "warnings": []
+  },
+  "leaf": {
+    "verdict": "confident",
+    "label": "Wheat___Yellow_Rust",
+    "category": "fungal_disease",
+    "model_score": 0.998,
+    "lesion_pct": 45.7,
+    "reason_en": "Model (1.00) and Gemini agree: Wheat___Yellow_Rust."
+  },
+  "bottle": {
+    "product_name": "Spectracide MALATHION",
+    "product_name_urdu": null,
+    "product_name_roman": "Spectracide MALATHION",
+    "active_ingredient": "MALATHION",
+    "product_type": "insecticide",
+    "label_readable": true,
+    "type_words_seen": [
+      "INSECT SPRAY CONCENTRATE"
+    ],
+    "type_source": "ingredient",
+    "warnings": [],
+    "error": null
+  },
+  "spray": {
+    "verdict": "wrong_type",
+    "reason_en": "Do not spray this bottle: it is an insecticide, but a fungal disease needs a fungicide. Confirm with your agriculture officer.",
+    "category": "fungal_disease",
+    "product_type": "insecticide",
+    "needed_type": "fungicide",
+    "officer_line": true
+  },
+  "reply": {
+    "urdu": "آپ کی گندم پر پیلی کنگی ہے جس کے لیے پھپھوندی مار دوا چاہیے، لیکن آپ کی بوتل Spectracide MALATHION کیڑے مار دوا ہے اس لیے یہ سپرے نہ کریں۔ ابھی پانی لگانے کی ضرورت نہیں۔ لیبل پر لکھی ہدایات پڑھیں اور زرعی افسر سے تصدیق کریں۔",
+    "english": "Your wheat has yellow rust which needs a fungicide, but your bottle Spectracide MALATHION is an insecticide, so do not use this spray. No watering is needed right now. Follow the label and confirm with your agriculture officer.",
+    "source": "gemini",
+    "problems": [],
+    "warnings": [],
+    "error": null
+  },
+  "audio_url": "/files/6308e652c46d/reply.mp3",
+  "leaf_marked_url": "/files/6308e652c46d/leaf_marked.jpg",
+  "log_written": true,
+  "report_path": null,
+  "steps": [
+    {
+      "agent": "advisor",
+      "tool": "plan",
+      "via": "gemini",
+      "status": "ok",
+      "detail_en": "Advisor chose next: understand_request.",
+      "ms": 3592,
+      "by": "adk"
+    },
+    {
+      "agent": "listener",
+      "tool": "understand_request",
+      "via": "gemini",
+      "status": "ok",
+      "detail_en": "Understood from typed text (roman_urdu): asks leaf, spray; crop wheat. The farmer asks about yellow stripes on wheat leaves, whether a specific spray is correct, and when to apply it.",
+      "ms": 1464,
+      "by": "adk"
+    },
+    {
+      "agent": "advisor",
+      "tool": "plan",
+      "via": "gemini",
+      "status": "ok",
+      "detail_en": "Advisor chose in parallel: weather_forecast, check_leaf, check_bottle.",
+      "ms": 1462,
+      "by": "adk"
+    },
+    {
+      "agent": "weather",
+      "tool": "weather_forecast",
+      "via": "mcp",
+      "status": "ok",
+      "detail_en": "Open-Meteo MCP: 7 days, 168 hours, 0.0 mm rain in 7 days.",
+      "ms": 462,
+      "by": "adk"
+    },
+    {
+      "agent": "leaf",
+      "tool": "check_leaf",
+      "via": "model",
+      "status": "ok",
+      "detail_en": "Model: Wheat___Yellow_Rust 1.00 (top Wheat___Yellow_Rust); Gemini: Wheat___Yellow_Rust; damage 45.7 % -> confident. Model (1.00) and Gemini agree: Wheat___Yellow_Rust.",
+      "ms": 1803,
+      "by": "adk"
+    },
+    {
+      "agent": "spray",
+      "tool": "check_bottle",
+      "via": "gemini",
+      "status": "ok",
+      "detail_en": "Label: Spectracide MALATHION; type insecticide (decided from ingredient).",
+      "ms": 1927,
+      "by": "adk"
+    },
+    {
+      "agent": "advisor",
+      "tool": "plan",
+      "via": "gemini",
+      "status": "ok",
+      "detail_en": "Advisor chose in parallel: decide_water_and_spray, check_spray_match.",
+      "ms": 1280,
+      "by": "adk"
+    },
+    {
+      "agent": "weather",
+      "tool": "decide_water_and_spray",
+      "via": "python",
+      "status": "ok",
+      "detail_en": "FAO-56: crop use 10.0 mm, rain 7d 0.0 mm -> no_water_needed. Spray window: 2026-11-27T07:00.",
+      "ms": 4,
+      "by": "adk"
+    },
+    {
+      "agent": "spray",
+      "tool": "check_spray_match",
+      "via": "python",
+      "status": "ok",
+      "detail_en": "Problem fungal_disease, bottle insecticide -> wrong_type. Do not spray this bottle: it is an insecticide, but a fungal disease needs a fungicide. Confirm with your agriculture officer.",
+      "ms": 0,
+      "by": "adk"
+    },
+    {
+      "agent": "advisor",
+      "tool": "plan",
+      "via": "gemini",
+      "status": "ok",
+      "detail_en": "Advisor chose in parallel: append_file, write_urdu_reply.",
+      "ms": 2352,
+      "by": "adk"
+    },
+    {
+      "agent": "advisor",
+      "tool": "append_file",
+      "via": "mcp",
+      "status": "ok",
+      "detail_en": "File-system MCP wrote log.md (text from app code).",
+      "ms": 49,
+      "by": "adk"
+    },
+    {
+      "agent": "advisor",
+      "tool": "write_urdu_reply",
+      "via": "gemini",
+      "status": "ok",
+      "detail_en": "Reply (gemini, 224 chars Urdu); voice ur-PK-UzmaNeural. Your wheat has yellow rust which needs a fungicide, but your bottle Spectracide MALATHION is an insecticide, so do not use this spray. No watering is needed right now. Follow the label and confirm with your agriculture officer.",
+      "ms": 11898,
+      "by": "adk"
+    },
+    {
+      "agent": "advisor",
+      "tool": "finish",
+      "via": "gemini",
+      "status": "ok",
+      "detail_en": "I used understand_request, weather_forecast, check_leaf, check_bottle, decide_water_and_spray, check_spray_match, append_file, and write_urdu_reply.",
+      "ms": 1587,
+      "by": "adk"
+    }
+  ],
+  "mode": "adk",
+  "gemini_calls": 9,
+  "warnings": []
+}

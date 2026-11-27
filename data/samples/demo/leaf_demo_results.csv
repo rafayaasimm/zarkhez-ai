@@ -1,0 +1,23 @@
+file,crop,expected,got,verdict,ok,model_in_crop,model_score,gemini,gemini_ok,lesion_pct,reason
+wheat_yellow_rust/jic_YellowRust2606.png,wheat,Wheat___Yellow_Rust,Wheat___Yellow_Rust,confident,True,Wheat___Yellow_Rust,0.998,Wheat___Yellow_Rust,True,45.7,Model (1.00) and Gemini agree: Wheat___Yellow_Rust.
+wheat_yellow_rust/jic_YellowRust201.png,wheat,Wheat___Yellow_Rust,Wheat___Yellow_Rust,confident,True,Wheat___Yellow_Rust,0.995,Wheat___Yellow_Rust,True,9.4,Model (0.99) and Gemini agree: Wheat___Yellow_Rust.
+wheat_yellow_rust/jic_YellowRust2668.png,wheat,Wheat___Yellow_Rust,Wheat___Yellow_Rust,confident,True,Wheat___Yellow_Rust,0.993,Wheat___Yellow_Rust,True,20.1,Model (0.99) and Gemini agree: Wheat___Yellow_Rust.
+wheat_brown_rust/jic_BrownRust1393.png,wheat,Wheat___Brown_Rust,Wheat___Brown_Rust,confident,True,Wheat___Brown_Rust,0.999,Wheat___Brown_Rust,True,22.6,Model (1.00) and Gemini agree: Wheat___Brown_Rust.
+wheat_brown_rust/jic_BrownRust523.png,wheat,Wheat___Brown_Rust,Wheat___Brown_Rust,confident,True,Wheat___Brown_Rust,0.998,Wheat___Brown_Rust,True,10.1,Model (1.00) and Gemini agree: Wheat___Brown_Rust.
+wheat_brown_rust/jic_BrownRust2378.png,wheat,Wheat___Brown_Rust,Wheat___Brown_Rust,confident,True,Wheat___Brown_Rust,0.998,Wheat___Brown_Rust,True,36.8,Model (1.00) and Gemini agree: Wheat___Brown_Rust.
+wheat_healthy/jic_Healthy469.png,wheat,Wheat___Healthy,Wheat___Healthy,healthy,True,Wheat___Healthy,0.997,Wheat___Healthy,True,11.9,Model (1.00) and Gemini both say healthy.
+wheat_healthy/jic_Healthy17.png,wheat,Wheat___Healthy,retake,retake,False,Wheat___Healthy,0.989,none,False,1.0,"The photo is not clear enough to judge. Please take a clearer, closer photo of a single wheat leaf showing symptoms clearly."
+wheat_healthy/jic_Healthy724.png,wheat,Wheat___Healthy,not_sure,not_sure,False,Wheat___Healthy,0.987,Wheat___Yellow_Rust,False,7.4,"Model says Wheat___Healthy, Gemini says Wheat___Yellow_Rust: they disagree."
+rice_brown_spot/rl06b_brown_spot_248.jpg,rice,Rice___Brown_Spot,Rice___Brown_Spot,confident,True,Rice___Brown_Spot,0.998,Rice___Brown_Spot,True,1.0,Model (1.00) and Gemini agree: Rice___Brown_Spot.
+rice_brown_spot/rl06b_brown_spot_246.jpg,rice,Rice___Brown_Spot,Rice___Brown_Spot,confident,True,Rice___Brown_Spot,0.978,Rice___Brown_Spot,True,1.3,Model (0.98) and Gemini agree: Rice___Brown_Spot.
+rice_brown_spot/riceleafbd_310658884_446068057647401_6642037205738559820_n.jpg,rice,Rice___Brown_Spot,Rice___Brown_Spot,confident,True,Rice___Brown_Spot,0.998,Rice___Brown_Spot,True,4.5,Model (1.00) and Gemini agree: Rice___Brown_Spot.
+rice_healthy/rl06h_healthy_246.jpg,rice,Rice___Healthy,Rice___Healthy,healthy,True,Rice___Healthy,0.968,Rice___Healthy,True,5.0,Model (0.97) and Gemini both say healthy.
+rice_healthy/rl06h_healthy_162.jpg,rice,Rice___Healthy,Rice___Healthy,healthy,True,Rice___Healthy,0.963,Rice___Healthy,True,2.7,Model (0.96) and Gemini both say healthy.
+rice_healthy/rl06h_healthy_129.jpg,rice,Rice___Healthy,Rice___Healthy,healthy,True,Rice___Healthy,0.94,Rice___Healthy,True,11.8,Model (0.94) and Gemini both say healthy.
+rice_leaf_blast/bd5_IMG20241103121624.jpg,rice,Rice___Leaf_Blast,Rice___Leaf_Blast,confident,True,Rice___Leaf_Blast,0.999,Rice___Leaf_Blast,True,14.0,Model (1.00) and Gemini agree: Rice___Leaf_Blast.
+rice_leaf_blast/bd5_IMG_20241103_123501.jpg,rice,Rice___Leaf_Blast,Rice___Leaf_Blast,confident,True,Rice___Leaf_Blast,0.999,Rice___Leaf_Blast,True,1.4,Model (1.00) and Gemini agree: Rice___Leaf_Blast.
+rice_leaf_blast/bd5_IMG_20241103_120918.jpg,rice,Rice___Leaf_Blast,Rice___Leaf_Blast,confident,True,Rice___Leaf_Blast,0.999,Rice___Leaf_Blast,True,1.3,Model (1.00) and Gemini agree: Rice___Leaf_Blast.
+retake_not_a_leaf/soilmoist_20250428_171338.JPG,wheat,retake,retake,retake,True,Wheat___Yellow_Rust,0.459,none,True,0.0,"Gemini does not see a leaf in this photo. Please take a clear, close-up photo of a single wheat or rice leaf in good lighting."
+retake_not_a_leaf/soilmoist_20250427_230142.JPG,wheat,retake,retake,retake,True,Wheat___Brown_Rust,0.609,none,True,0.0,"Gemini does not see a leaf in this photo. Please take a clear, well-lit photo of a single wheat or rice leaf showing the problem."
+not_sure/iari_35.jpg,wheat,not_sure,not_sure,not_sure,True,Wheat___Yellow_Rust,0.693,Wheat___Yellow_Rust,False,11.9,"The model's best match is a rice label (Rice___Brown_Spot), not wheat."
+retake_other_crop/cosev_healthy_8.png,wheat,retake,retake,retake,True,Wheat___Yellow_Rust,0.588,none,True,0.0,The disease model says this is not a crop leaf (Invalid).

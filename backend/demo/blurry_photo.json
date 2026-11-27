@@ -1,0 +1,134 @@
+{
+  "run_id": "c9aa6a577055",
+  "request": {
+    "transcript": "Patte ko kya hua hai?",
+    "language": "roman_urdu",
+    "wants_water": false,
+    "wants_leaf": true,
+    "wants_spray": false,
+    "crop": "wheat",
+    "summary_en": "The farmer wants to know what is wrong with the wheat leaves.",
+    "days_since_water": null,
+    "source": "gemini_text",
+    "warnings": [],
+    "error": null
+  },
+  "water": null,
+  "leaf": {
+    "verdict": "retake",
+    "label": "none",
+    "category": "not_a_leaf",
+    "model_score": 0.566,
+    "lesion_pct": 0.8,
+    "reason_en": "Gemini does not see a leaf in this photo. Please take a clear, close-up photo of a single wheat leaf in good light."
+  },
+  "bottle": null,
+  "spray": null,
+  "reply": {
+    "urdu": "پتے کی تصویر صاف نہیں آئی۔ آپ دن کی روشنی میں ایک پتے کی قریب سے نئی تصویر بھیجیں۔",
+    "english": "The leaf photo was not clear. Send a new close photo of one leaf in daylight.",
+    "source": "gemini",
+    "problems": [],
+    "warnings": [],
+    "error": null
+  },
+  "audio_url": "/files/c9aa6a577055/reply.mp3",
+  "leaf_marked_url": "/files/c9aa6a577055/leaf_marked.jpg",
+  "log_written": true,
+  "report_path": null,
+  "steps": [
+    {
+      "agent": "advisor",
+      "tool": "plan",
+      "via": "gemini",
+      "status": "ok",
+      "detail_en": "Advisor chose next: understand_request.",
+      "ms": 2920,
+      "by": "adk"
+    },
+    {
+      "agent": "listener",
+      "tool": "understand_request",
+      "via": "gemini",
+      "status": "ok",
+      "detail_en": "Understood from typed text (roman_urdu): asks leaf; crop wheat. The farmer wants to know what is wrong with the wheat leaves.",
+      "ms": 1605,
+      "by": "adk"
+    },
+    {
+      "agent": "advisor",
+      "tool": "plan",
+      "via": "gemini",
+      "status": "ok",
+      "detail_en": "Advisor chose next: check_leaf.",
+      "ms": 1069,
+      "by": "adk"
+    },
+    {
+      "agent": "leaf",
+      "tool": "check_leaf",
+      "via": "model",
+      "status": "ok",
+      "detail_en": "Model: Wheat___Yellow_Rust 0.57 (top Wheat___Yellow_Rust); Gemini: none; damage 0.8 % -> retake. Gemini does not see a leaf in this photo. Please take a clear, close-up photo of a single wheat leaf in good light.",
+      "ms": 1589,
+      "by": "adk"
+    },
+    {
+      "agent": "advisor",
+      "tool": "plan",
+      "via": "gemini",
+      "status": "ok",
+      "detail_en": "Advisor chose in parallel: check_spray_match, append_file.",
+      "ms": 1584,
+      "by": "adk"
+    },
+    {
+      "agent": "advisor",
+      "tool": "check_spray_match",
+      "via": "python",
+      "status": "blocked",
+      "detail_en": "Blocked by app rule: no bottle photo and the farmer did not ask about spraying.",
+      "ms": 0,
+      "by": "adk"
+    },
+    {
+      "agent": "advisor",
+      "tool": "append_file",
+      "via": "mcp",
+      "status": "ok",
+      "detail_en": "File-system MCP wrote log.md (text from app code).",
+      "ms": 6,
+      "by": "adk"
+    },
+    {
+      "agent": "advisor",
+      "tool": "plan",
+      "via": "gemini",
+      "status": "ok",
+      "detail_en": "Advisor chose next: write_urdu_reply.",
+      "ms": 974,
+      "by": "adk"
+    },
+    {
+      "agent": "advisor",
+      "tool": "write_urdu_reply",
+      "via": "gemini",
+      "status": "ok",
+      "detail_en": "Reply (gemini, 82 chars Urdu); voice ur-PK-UzmaNeural. The leaf photo was not clear. Send a new close photo of one leaf in daylight.",
+      "ms": 6624,
+      "by": "adk"
+    },
+    {
+      "agent": "advisor",
+      "tool": "finish",
+      "via": "gemini",
+      "status": "ok",
+      "detail_en": "I used the understand_request, check_leaf, check_spray_match, append_file, and write_urdu_reply tools.",
+      "ms": 1006,
+      "by": "adk"
+    }
+  ],
+  "mode": "adk",
+  "gemini_calls": 8,
+  "warnings": []
+}

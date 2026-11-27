@@ -1,0 +1,31 @@
+# CPU-only torch wheels
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Google AI
+google-genai
+google-adk
+mcp
+
+# Backend API
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Disease model (CPU)
+torch
+transformers
+huggingface_hub
+
+# Images
+opencv-python-headless
+numpy
+Pillow
+
+# Voice
+edge-tts
+
+# Utilities
+pydantic
+python-dotenv
+httpx
+pytest

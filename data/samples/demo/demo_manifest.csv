@@ -1,0 +1,23 @@
+file,farmer_crop,true_label,model_top_label,top_score,in_crop_label,in_crop_score,model_verdict,source_never_used_in_training,source_url,licence
+wheat_yellow_rust/jic_YellowRust2606.png,wheat,Wheat___Yellow_Rust,Wheat___Yellow_Rust,0.991,Wheat___Yellow_Rust,0.998,confident,no,https://zenodo.org/records/7573133,CC BY 4.0
+wheat_yellow_rust/jic_YellowRust201.png,wheat,Wheat___Yellow_Rust,Wheat___Yellow_Rust,0.992,Wheat___Yellow_Rust,0.995,confident,no,https://zenodo.org/records/7573133,CC BY 4.0
+wheat_yellow_rust/jic_YellowRust2668.png,wheat,Wheat___Yellow_Rust,Wheat___Yellow_Rust,0.985,Wheat___Yellow_Rust,0.993,confident,no,https://zenodo.org/records/7573133,CC BY 4.0
+wheat_brown_rust/jic_BrownRust1393.png,wheat,Wheat___Brown_Rust,Wheat___Brown_Rust,0.993,Wheat___Brown_Rust,0.999,confident,no,https://zenodo.org/records/7573133,CC BY 4.0
+wheat_brown_rust/jic_BrownRust523.png,wheat,Wheat___Brown_Rust,Wheat___Brown_Rust,0.988,Wheat___Brown_Rust,0.998,confident,no,https://zenodo.org/records/7573133,CC BY 4.0
+wheat_brown_rust/jic_BrownRust2378.png,wheat,Wheat___Brown_Rust,Wheat___Brown_Rust,0.987,Wheat___Brown_Rust,0.998,confident,no,https://zenodo.org/records/7573133,CC BY 4.0
+wheat_healthy/jic_Healthy469.png,wheat,Wheat___Healthy,Wheat___Healthy,0.994,Wheat___Healthy,0.997,confident,no,https://zenodo.org/records/7573133,CC BY 4.0
+wheat_healthy/jic_Healthy17.png,wheat,Wheat___Healthy,Wheat___Healthy,0.943,Wheat___Healthy,0.989,confident,no,https://zenodo.org/records/7573133,CC BY 4.0
+wheat_healthy/jic_Healthy724.png,wheat,Wheat___Healthy,Wheat___Healthy,0.970,Wheat___Healthy,0.987,confident,no,https://zenodo.org/records/7573133,CC BY 4.0
+rice_brown_spot/rl06b_brown_spot_248.jpg,rice,Rice___Brown_Spot,Rice___Brown_Spot,0.994,Rice___Brown_Spot,0.998,confident,yes,https://data.mendeley.com/datasets/4sdw6gstgs,CC BY 4.0
+rice_brown_spot/rl06b_brown_spot_246.jpg,rice,Rice___Brown_Spot,Rice___Brown_Spot,0.939,Rice___Brown_Spot,0.978,confident,yes,https://data.mendeley.com/datasets/4sdw6gstgs,CC BY 4.0
+rice_brown_spot/riceleafbd_310658884_446068057647401_6642037205738559820_n.jpg,rice,Rice___Brown_Spot,Rice___Brown_Spot,0.988,Rice___Brown_Spot,0.998,confident,no,https://data.mendeley.com/datasets/kx9rx8p2mz,CC BY 4.0
+rice_healthy/rl06h_healthy_246.jpg,rice,Rice___Healthy,Rice___Healthy,0.809,Rice___Healthy,0.968,confident,yes,https://data.mendeley.com/datasets/4sdw6gstgs,CC BY 4.0
+rice_healthy/rl06h_healthy_162.jpg,rice,Rice___Healthy,Rice___Healthy,0.808,Rice___Healthy,0.963,confident,yes,https://data.mendeley.com/datasets/4sdw6gstgs,CC BY 4.0
+rice_healthy/rl06h_healthy_129.jpg,rice,Rice___Healthy,Rice___Healthy,0.815,Rice___Healthy,0.940,confident,yes,https://data.mendeley.com/datasets/4sdw6gstgs,CC BY 4.0
+rice_leaf_blast/bd5_IMG20241103121624.jpg,rice,Rice___Leaf_Blast,Rice___Leaf_Blast,0.994,Rice___Leaf_Blast,0.999,confident,no,https://data.mendeley.com/datasets/sjkptpgv79,CC BY 4.0
+rice_leaf_blast/bd5_IMG_20241103_123501.jpg,rice,Rice___Leaf_Blast,Rice___Leaf_Blast,0.996,Rice___Leaf_Blast,0.999,confident,no,https://data.mendeley.com/datasets/sjkptpgv79,CC BY 4.0
+rice_leaf_blast/bd5_IMG_20241103_120918.jpg,rice,Rice___Leaf_Blast,Rice___Leaf_Blast,0.996,Rice___Leaf_Blast,0.999,confident,no,https://data.mendeley.com/datasets/sjkptpgv79,CC BY 4.0
+retake_not_a_leaf/soilmoist_20250428_171338.JPG,wheat,Invalid,Invalid,0.557,Wheat___Yellow_Rust,0.459,retake,no,https://data.mendeley.com/datasets/skcc44yvvg,CC BY 4.0
+retake_not_a_leaf/soilmoist_20250427_230142.JPG,wheat,Invalid,Invalid,0.885,Wheat___Brown_Rust,0.609,retake,no,https://data.mendeley.com/datasets/skcc44yvvg,CC BY 4.0
+not_sure/iari_35.jpg,wheat,Wheat___Brown_Rust,Rice___Brown_Spot,0.208,Wheat___Yellow_Rust,0.693,not_sure,yes,https://data.mendeley.com/datasets/th422bg4yd,CC BY 4.0
+retake_other_crop/cosev_healthy_8.png,wheat,other_crop,Invalid,0.944,Wheat___Yellow_Rust,0.588,retake,no,https://data.mendeley.com/datasets/y7544ghy3y,CC BY 4.0
